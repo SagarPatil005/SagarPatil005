@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 BCA Graduate
+- 🎓 BCA Graduated
 - 💻 Certified Java Full Stack Developer
 - 🌱 Currently learning JavaScript(ES6) and React.js
 - 🔭 Working on real-world Java web applications
